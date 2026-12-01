@@ -8,3 +8,4 @@ reddit.com
 finance.yahoo.com
 deeplol.gg
 op.gg
+goal.com
