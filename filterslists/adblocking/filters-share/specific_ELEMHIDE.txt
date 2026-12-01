@@ -97,6 +97,7 @@ dpg.danawa.com###danawa-gnb-banner
 m.danawa.com##.goods-list__ad
 danawa.com###danawa_main_container > .main-top > .main-top__center > .main-middlebnr
 !
+m.ppomppu.co.kr###wrap > div[style^="margin:"]:not([class])
 nara-speller.co.kr##.pc\:bg-slate-200.dark\:pc\:bg-dark-base
 webtoonguide.com###free-webtoon-2024-index-page
 ygosu.com##table tr:has(> td.tit > a[href*="_article/ad/"])
@@ -1043,7 +1044,7 @@ lecturernews.com##div[style].text-center
 metroseoul.co.kr##div[id^="layerPopup_"]
 algumon.com##ul.post-list > li[class^="post-"]:not([id]):not([data-post-id])
 nzkoreapost.com##div[id^="agnb-"][class^="agnb-"][style]
-nzkoreapost.com##li[class$="-ad"]
+m.ppomppu.co.kr,nzkoreapost.com##li[class$="-ad"]
 nzkoreapost.com##div[id^="article"].miso-post-gallery
 orbi.kr##.oxad
 hashcode.co.kr##[class][itemtype*="//schema.org/"] > .right
