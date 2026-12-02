@@ -97,6 +97,7 @@ dpg.danawa.com###danawa-gnb-banner
 m.danawa.com##.goods-list__ad
 danawa.com###danawa_main_container > .main-top > .main-top__center > .main-middlebnr
 !
+spotvnews.co.kr##.topBannerSwiper
 m.ppomppu.co.kr###wrap > div[style^="margin:"]:not([class])
 nara-speller.co.kr##.pc\:bg-slate-200.dark\:pc\:bg-dark-base
 webtoonguide.com###free-webtoon-2024-index-page
