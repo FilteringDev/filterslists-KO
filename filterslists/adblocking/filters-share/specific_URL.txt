@@ -31,6 +31,8 @@
 ||prod.danawa.com/info/ajax/getPowerClickProductList.ajax.php
 ||prod.danawa.com/bridge/loadingBridgePowerClick.php$document
 !
+||mymuse.chat^$subdocument
+||ilbe.com/dealcard$subdocument
 ||ppomppu.co.kr/zboard/data3/banner/$image
 ||kr.object.ncloudstorage.com/real-spotv-private/banner/
 ||webtoonguide.com/api-v2/ad-
