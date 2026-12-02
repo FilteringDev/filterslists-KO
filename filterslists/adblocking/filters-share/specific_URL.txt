@@ -31,8 +31,8 @@
 ||prod.danawa.com/info/ajax/getPowerClickProductList.ajax.php
 ||prod.danawa.com/bridge/loadingBridgePowerClick.php$document
 !
+||ppomppu.co.kr/zboard/data3/banner/$image
 ||kr.object.ncloudstorage.com/real-spotv-private/banner/
-||cdn*.ppomppu.co.kr/zboard/data*/banner/right/
 ||webtoonguide.com/api-v2/ad-
 ||cdn.jsdelivr.net/npm/@adrop/ads-web-sdk@
 ||etoland.co.kr/api/naver/powerplace
