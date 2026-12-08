@@ -1,3 +1,5 @@
+||newxtoon*.com/build/assets/home-ad-popups$domain=newxtoon5.com|newxtoon6.com|newxtoon7.com|newxtoon8.com|newxtoon9.com|newxtoon10.com|newxtoon11.com|newxtoon12.com|newxtoon13.com
+|||quicksharefiles.*/ads/$domain=newxtoon5.com|newxtoon6.com|newxtoon7.com|newxtoon8.com|newxtoon9.com|newxtoon10.com|newxtoon11.com|newxtoon12.com|newxtoon13.com
 blacktoon510.com,blacktoon511.com,blacktoon512.com,blacktoon513.com,blacktoon514.com,blacktoon515.com,blacktoon516.com,blacktoon517.com,blacktoon518.com,blacktoon519.com,blacktoon520.com,blacktoon521.com##.banner.container > .row > .col-6
 blacktoon510.com,blacktoon511.com,blacktoon512.com,blacktoon513.com,blacktoon514.com,blacktoon515.com,blacktoon516.com,blacktoon517.com,blacktoon518.com,blacktoon519.com,blacktoon520.com,blacktoon521.com##.toon-viewer .col-12[style^="padding:"]
 blacktoon510.com,blacktoon511.com,blacktoon512.com,blacktoon513.com,blacktoon514.com,blacktoon515.com,blacktoon516.com,blacktoon517.com,blacktoon518.com,blacktoon519.com,blacktoon520.com,blacktoon521.com#?#.alert.alert-danger:has(> a:contains([AD]))
