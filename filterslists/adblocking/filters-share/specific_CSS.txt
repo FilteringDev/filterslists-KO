@@ -1,3 +1,10 @@
+! naver.com
+www.naver.com#$##shortcutArea { height: auto !important; padding-left: 14px !important; }
+search.shopping.naver.com#$#.seller_filter_area ~ div[class*="_list_"] div[class^="adProduct_item"] { visibility: hidden !important; height: 1px !important; padding: 0 !important; }
+www.naver.com#$##shortcutArea { padding-left: 64px !important; }
+www.naver.com#$#div[class^="Layout-module_"] #newsstand { margin-top: 0px !important; }
+www.naver.com#$##topSearchWrap { padding-bottom: 50px !important; }
+kin.naver.com#$#.wrap_home .section_spot .best_qna_wrap { width: 100% !important; }
 !
 zum.com#$#.widget_container { min-height: auto !important; }
 joinsmediacanada.com#$##container.highChk { width: 100% !important; }
@@ -19,12 +26,9 @@ lol.ps#$##summoner-name-header-container { width: 100% !important; }
 2798731938.zigcou.com#$#.relative > .z-0 { display: none !important; }
 2798731938.zigcou.com#$#.relative .post-contents > div[style] { height: auto !important; }
 lawtimes.co.kr#$#div[class*=" "]:has( + div[class*=" "] > div > a[target="_blank"][href^="https://"]) { width: 100% !important; }
-www.naver.com#$##shortcutArea { height: auto !important; padding-left: 14px !important; }
-search.shopping.naver.com#$#.seller_filter_area ~ div[class*="_list_"] div[class^="adProduct_item"] { visibility: hidden !important; height: 1px !important; padding: 0 !important; }
 academy.prompie.com#$#body > #academyMainModal:has(a[href^="https://academy.prompie.com/banners/"]) { display: none !important; }
 academy.prompie.com#$#body.modal-open:has(> #academyMainModal a[href^="https://academy.prompie.com/banners/"]) { overflow: auto !important; }
 academy.prompie.com#$#body > #academyMainModal:has(a[href^="https://academy.prompie.com/banners/"]) ~ .modal-backdrop { display: none !important; }
-www.naver.com#$##shortcutArea { padding-left: 64px !important; }
 ggulzam.zal.kr#$#.partners-inside { display: none !important; }
 ggulzam.zal.kr#$#.inside-content-background-gradient { display: none !important; }
 ggulzam.zal.kr#$##inner-content-body.hided { max-height: fit-content !important; }
@@ -70,7 +74,6 @@ yes24.com#$##mbnRoll_001 > .mbnRollUnit > .pagen_1 { width: 239px !important; }
 yes24.com#$##mbnRoll_001 > .mbnRollUnit > .pagen_2 { width: 239px !important; left: 239px !important; }
 yes24.com#$##mbnRoll_001 > .mbnRollUnit > .pagen_3 { width: 239px !important; left: 478px !important; }
 yes24.com#$##mbnRoll_001 > .mbnRollUnit > .pagen_4 { width: 240px !important; left: 717px !important; }
-www.naver.com#$#div[class^="Layout-module_"] #newsstand { margin-top: 0px !important; }
 ktestone.com#$#.article-adCover-div { height: 100% !important; }
 semoi.kr#$##bo_ad { display: none !important; }
 chchclub.com#$#.content.partners-wrap { max-height: 100% !important; }
@@ -94,7 +97,6 @@ simcong.com#$#.waiting_coupang_wrap { display: none !important; }
 simcong.com#$#.result_wrap { display: block !important; }
 simcong.com#$#.quiz_list:not([style]) ~ .result_wrap .restart { display: none !important; }
 gorani.kr#$#.column_content { margin-top: 50px !important; }
-www.naver.com#$##topSearchWrap { padding-bottom: 50px !important; }
 dodot.cafe24.com,loapost.cafe24.com,jiavr.xyz,ohohz.cafe24.com#$##content .ad_parent { height: 100% !important; overflow: auto !important; }
 marupost.mycafe24.com#$##welcome-ad { display: none !important; }
 bloter.net#$#.respons-edit > div[style].float-left { width: 100% !important; }
@@ -188,7 +190,6 @@ www.ebs.co.kr#$#.ebs_item .inner > div[class] { width: 50% !important; }
 megabox.co.kr#$#header.main-header { top: 0px !important; }
 edit.incruit.com#$#.errorlay .new-login-warp { padding-top: 20px !important; margin-left: calc(50% - 232.5px) !important; }
 m.nocutnews.co.kr#$##pnlContainer .con_b > .reply_b { margin: 0px auto !important; }
-kin.naver.com#$#.wrap_home .section_spot .best_qna_wrap { width: 100% !important; }
 te31.com#$##contentmemo ~ .adsbygoogle > div[style^="font-size:"] { width: 100% !important; }
 sso.pping.kr#$#.content_join { margin-left: calc(50% - 200px) !important; }
 edufindkorea.com#$##body_wrap > #body_main > div[style]:nth-child(1), #body_wrap > #body_main > div[style]:nth-child(3) { width: calc(50% - 5px) !important; }
