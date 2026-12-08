@@ -20,6 +20,7 @@ m.fmkorea.com#%#//scriptlet('json-prune', '$..[?(@.c && @.h && @.d && @.u || @ =
 ! chzzk.naver.com
 chzzk.naver.com#%#//scriptlet('trusted-set-local-storage-item', 'homeSkinCollapsedUntil', '9999999999999')
 !
+map.naver.com#%#//scriptlet('json-prune-fetch-response', 'items.[-].isAd.[=].true', 'items.[].campaign', '/api\/v[0-9]+\/overlayItem/')
 imbc.com#%#//scriptlet('json-prune-xhr-response', 'AdInfo', 'AdInfo.adtype', '/Player\/PlayerUtil|Player\/MbicPlayerUtil/')
 stdpay.inicis.com#%#//scriptlet('prevent-window-open', 'ds-cdn.inicis.com/ad/')
 chuchu.gg#%#//scriptlet('set-cookie', 'daily_ad_closed', 'true')

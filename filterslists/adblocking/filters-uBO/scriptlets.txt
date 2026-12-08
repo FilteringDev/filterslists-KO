@@ -24,6 +24,7 @@ m.fmkorea.com##+js(json-edit, '$..[?@.c=/YWRlci5uYXZlci5j|ZXIubmF2ZXIuY29t|ZGVyL
 ! chzzk.naver.com
 chzzk.naver.com##+js(trusted-set-local-storage-item, homeSkinCollapsedUntil, 9999999999999)
 !
+map.naver.com##+js(json-edit-fetch-response, v2:$.items[?@.campaign];$.items[?@.isAd==true], propsToMatch, /api\/v[0-9]+\/overlayItem/)
 imbc.com##+js(json-prune-xhr-response, AdInfo, AdInfo.adtype, propsToMatch, url:/Player\/PlayerUtil|Player\/MbicPlayerUtil/)
 stdpay.inicis.com##+js(prevent-window-open, ds-cdn.inicis.com/ad/)
 chuchu.gg##+js(set-cookie, daily_ad_closed, true)
