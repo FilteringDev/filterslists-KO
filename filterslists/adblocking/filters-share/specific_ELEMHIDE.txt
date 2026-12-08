@@ -34,7 +34,6 @@ moyoplan.com##div[class^="Banner"]
 biz.sbs.co.kr,kyeongin.com,www.daum.net,m.health.chosun.com,hani.co.kr,asiatime.co.kr,kizmom.hankyung.com,www.cgv.co.kr,zum.com,kyeonggi.com,medicaltimes.com,kpanews.co.kr,donga.com,busan.com,fnnews.com,m.munhwa.com,m.kmib.co.kr##div[class*="_ad"]
 ! ##div[id*="Banner"]
 evape.kr,kin.naver.com##div[id*="Banner"]
-m.kin.naver.com##div[class*="QnaEnd_daBanner__"]
 ! ##div[class*="_AD"]
 0db.co.kr##div[class*="_AD"]
 ! ##section[class$="-ads"]
@@ -71,6 +70,52 @@ m.search.naver.com##ul > li[data-slog-content][data-slog-visible]:has(> div[clas
 chzzk.naver.com###layout-body > div[class^="_container_"] > div[class^="_section_"] > section[class^="_container_"] > div[class^="_list_"] > .flicking-viewport > .flicking-camera > div[class^="_item_"]:has(> a[href^="https://mkt.naver.com/"])
 section.blog.naver.com##.area_advertisement
 stock.naver.com##div[class*="_advertisement-area"]
+m.kin.naver.com##div[class*="QnaEnd_daBanner__"]
+search.shopping.naver.com###content > div[class^="section_section__"] > div[class^="brandStoreBlock_brand_store_module__"] ul.flicking-camera > li[class^="brandStoreProductList_item__"]:has(> div > a[href^="https://ader.naver.com/"])
+search.naver.com##div[data-block-id*="_powercontents_"]
+search.naver.com##div[id^="fdr-"].sc_new .sds-comps-vertical-layout:has(> div[data-power-content-url])
+search.naver.com##div[id^="fdr-"].sc_new .sds-comps-vertical-layout:has(> div[data-power-content-url]) + span
+search.naver.com##ul > li[data-slog-content][data-slog-visible]:has(div[id^="view_type_guide_"] button svg[width] path:is([d^="M13.596 10.988c0"], [d^="M13.096 10.988c0"]))
+search.naver.com##.book_list_wrap li[data-ad="true"]
+m.search.naver.com##.book_recommend_list .api_flicking_wrap > div[data-slog-content^="bok_ans:pmax-"]
+search.naver.com##.book_recommend_list .api_flicking_wrap > div[data-effective-adlog]
+search.naver.com##.book_correct .shop_area .item_sub:has(> .sub_inner > .tit_bx > a[href^="https://ader.naver.com/"])
+m.search.naver.com##body .sp_brand
+shopping.naver.com##ul[class^="compositeCardList_product_list_"] > li:has(div[class*="_advertisement_area__"])
+shopping.naver.com##div[class^="brandCRMProductList_"] li[class^="brandCRMProductList_item_"]:has(svg[class^="advertisementTag_"])
+search.naver.com##li:is([data-slog-content*=":pmax-"], [data-nmb_hpl-doc-id*="_nad-"], [data-loc_plce-doc-id*="_nad-"], [data-slog-content*=":nad-"], [data-rbp_lpa-doc-id*="nad-"])
+search.naver.com###sub_pack > .brand_new_ui.searching_view
+naver.com##a[href^="https://siape.veta.naver.com/"]
+www.naver.com###shortcutArea .shortcut_item:has( > a[href*="veta.naver.com"] > i.ico_ad)
+pay.naver.com##div[class*="PaymentLayout_article_"] div[class*="AdBanner_article_"]
+new-m.pay.naver.com##div[class^="SmartChannel_article__"]:has(> div[class*="SmartChannel_"])
+pay.naver.com##div[class^="RecommendBanner_article__"]
+pay.naver.com##li[class^="ListBanner_article__"]
+new-m.pay.naver.com##div[class^="AdReward_list_"] > div[class^="ADRewardGladBanner_article_"]
+mail.naver.com##.mail_toolbar ~ .smart_channel
+comic.naver.com##.wt_viewer .preview_store:not(:has(> img[src*="image-comic.pstatic.net/webtoon/event/contentsBanner/"]))
+www.naver.com###newsstand ~ #feed.id_cargame .feed_box:has(span[class^="HighlightedColumnView-module__tag_ad_"])
+www.naver.com###root div[class^="Layout-module__content_"]:has(iframe[src^="https://shopsquare.naver.com/"])
+www.naver.com##div[class^="Layout-module__content_area_"]:has(> div[class*="_banner_"])
+search.naver.com##div[id^="power_link_together_"]
+shopping.naver.com##div[id$="-TREND_SHOP_V2"]
+m.comic.naver.com##.band_banner
+search.naver.com##div:is(._pl_section, ._bz_section, .sc_new).ad_section
+cafe.naver.com##div.ArticleFormBanner:has(> a[href^="https://link.coupang.com"])
+www.naver.com##a[class*="_banner_"]
+m.search.naver.com##._shopAdRoot
+msearch.shopping.naver.com##div[class^="products_search_list"] div[class^="adProduct_"][id*="lst_"]
+blog.naver.com###ssp-adpost
+m.search.naver.com##.sc._pwl_video_container
+search.naver.com##.brand_search
+m.search.naver.com##section[class*="ad_"]
+m.comic.naver.com###ct div[class^="ly_"]
+www.naver.com##div[id^="veta_"]
+m.naver.com###MM_aside_smartad_container
+m.naver.com##.ISSUE-BANNER-AD
+m.naver.com##div.brick-vowel > div[data-block-code="AD-SMART-CHANNEL"].MM_DA_SMARTCHANNEL
+comic.naver.com##[id^="flex_ad_"]
+pcmap.place.naver.com###_pcmap_list_scroll_container > ul > li[data-laim-exp-id="undefined*e"]
 ! danawa.com
 prod.danawa.com##div.aspect-\[1262\/91\]:has(> iframe[src^="https://ad.danawa.com/"])
 prod.danawa.com##div.h-\[110px\]:has(> iframe[src^="//ad.danawa.com/"])
@@ -321,8 +366,6 @@ m.bustago.or.kr###safeconnectAddBox
 dundam.xyz##.instv-ad
 algumon.com##.bg-base-100:has(> div.adsense-container > ins.adsbygoogle)
 excellesports.com##.modal_contents .modal_wrap
-search.shopping.naver.com###content > div[class^="section_section__"] > div[class^="brandStoreBlock_brand_store_module__"] ul.flicking-camera > li[class^="brandStoreProductList_item__"]:has(> div > a[href^="https://ader.naver.com/"])
-search.naver.com##div[data-block-id*="_powercontents_"]
 enjuso.com##.enjuso_exp > a[href^="https://"]
 m.cafe.daum.net##.nativead-placeholder
 w.nicesongtoyou.com##.post-content p ~ div:has(.chatgin-a)
@@ -352,17 +395,10 @@ web.humoruniv.com###naver_adpost_wrap
 maplescouter.com##div.items-center:empty
 yozm.wishket.com##.grid-in-advertisement > a[href]
 yozm.wishket.com##div.box-border:has(> a[href] > img[alt="advertisement"])
-search.naver.com##div[id^="fdr-"].sc_new .sds-comps-vertical-layout:has(> div[data-power-content-url])
-search.naver.com##div[id^="fdr-"].sc_new .sds-comps-vertical-layout:has(> div[data-power-content-url]) + span
 search.11st.co.kr###section_topAdArea
 m.ppomppu.co.kr##.ct > .category_box ~ .hot_tag ~ div[style^="text-align:center;width:"]
-search.naver.com##ul > li[data-slog-content][data-slog-visible]:has(div[id^="view_type_guide_"] button svg[width] path:is([d^="M13.596 10.988c0"], [d^="M13.096 10.988c0"]))
 maplescouter.com##.gap-2 > div[class="min-w-[440px]"]
 maplescouter.com##div[class=""] > .flex-col > .justify-center:has(> div[class$="h-[100px]"])
-search.naver.com##.book_list_wrap li[data-ad="true"]
-m.search.naver.com##.book_recommend_list .api_flicking_wrap > div[data-slog-content^="bok_ans:pmax-"]
-search.naver.com##.book_recommend_list .api_flicking_wrap > div[data-effective-adlog]
-search.naver.com##.book_correct .shop_area .item_sub:has(> .sub_inner > .tit_bx > a[href^="https://ader.naver.com/"])
 uwayapply.com##.recom_univ
 uwayapply.com##.media_area
 uwayapply.com##.power_univ
@@ -411,9 +447,6 @@ instiz.net###topfixed ~ div[class]:has(> div[id^="sense"][style])
 instiz.net##div[id^="sense"][style]
 webtoonguide.com##.ticket-banner
 webtoonguide.com##.webtoonguide-pick-swiper-container:not(:has(a[href^="/ko/db/"]))
-m.search.naver.com##body .sp_brand
-shopping.naver.com##ul[class^="compositeCardList_product_list_"] > li:has(div[class*="_advertisement_area__"])
-shopping.naver.com##div[class^="brandCRMProductList_"] li[class^="brandCRMProductList_item_"]:has(svg[class^="advertisementTag_"])
 www.daum.net##div[style^="min-height:"].box_g
 m.ppomppu.co.kr##li[id$="_ad"]
 dogdrip.net##div[id^="npl-content-"]
@@ -440,8 +473,6 @@ kgnews.co.kr###news_body_area > div[style*="height:"]
 mlbpark.donga.com##div[id^="naver_cont"]
 namechart.kr##.container ~ .border-t:has(ins.adsbygoogle)
 dogdrip.net##.board-list .list > li:has(> #dogdripPowerLink, > #npl-list)
-search.naver.com##li:is([data-slog-content*=":pmax-"], [data-nmb_hpl-doc-id*="_nad-"], [data-loc_plce-doc-id*="_nad-"], [data-slog-content*=":nad-"], [data-rbp_lpa-doc-id*="nad-"])
-search.naver.com###sub_pack > .brand_new_ui.searching_view
 url.kr##body > header ~ .py-4 ~ .container:has(~ .mt-5)
 url.kr##.alert-danger ~ .container
 dak.gg##div[id^="venatus-"][id*="-banner-"]
@@ -480,7 +511,6 @@ a-ha.io##div[class*=" "]:has(> .gliaplayer-container)
 lol.ps##div[class~="before:bg-psgr-disabled"]
 deeplol.gg,lol.ps##div[data-ad]
 a-ha.io##main div[class*=" "]:has(> div[id^="div-gpt-"] + div[height])
-naver.com##a[href^="https://siape.veta.naver.com/"]
 m.dt.co.kr##div[data-slot^="adforus_"]
 fnnews.com##.col-300 > div[style^="height:"]
 hankookilbo.com##div[class*="-ad-"]:not(data-el)
@@ -491,7 +521,6 @@ banhub.xyz##div.fixed:has(> div.container)
 banhub.xyz##div.hidden[class*="xl:block"]
 m.gmarket.co.kr##.js-impressionable
 gmarket.co.kr###login-banner-box
-www.naver.com###shortcutArea .shortcut_item:has( > a[href*="veta.naver.com"] > i.ico_ad)
 cvsnet.co.kr##.reserEvent
 news.mtn.co.kr##div:not([class]) > a[href][target]
 news.mtn.co.kr##aside > div[class]:has(> div:not([class]) > div[id^="taboola-"])
@@ -502,11 +531,6 @@ kidd.co.kr##.act-banner-box-wrapper
 m.thebigdata.co.kr##.fdimmed ~ div[style^="max-width:"]
 ajunews.com###articleBody ~ div[class$="_banner"]
 ajunews.com###articleBody > div[style*="height:"]
-pay.naver.com##div[class*="PaymentLayout_article_"] div[class*="AdBanner_article_"]
-new-m.pay.naver.com##div[class^="SmartChannel_article__"]:has(> div[class*="SmartChannel_"])
-pay.naver.com##div[class^="RecommendBanner_article__"]
-pay.naver.com##li[class^="ListBanner_article__"]
-new-m.pay.naver.com##div[class^="AdReward_list_"] > div[class^="ADRewardGladBanner_article_"]
 bbs.ruliweb.com##div[style*=" "] > div[id][style].relative
 bbs.ruliweb.com##div[class^="adrr_"]
 bbs.ruliweb.com##div[style].ti_wrapper
@@ -524,13 +548,8 @@ nunting.kr###app > aside[style*="margin-top:"].v-navigation-drawer--right
 m.etoday.co.kr##.containerWrap > .boxContWrap ~ section > div[style*="margin:"][style*="text-align:"]
 time.navyism.com###navyismMainContainer > div[style^="width:"]
 op.skill.or.kr##a[href^="https://link.coupang.com/"]
-mail.naver.com##.mail_toolbar ~ .smart_channel
 brainbox.co.kr##section[class$="_banner"]
-comic.naver.com##.wt_viewer .preview_store:not(:has(> img[src*="image-comic.pstatic.net/webtoon/event/contentsBanner/"]))
 app.dcinside.com,m.dcinside.com##.brick-wid > .grid:has(> *[id*="_title"] ~ *[style] .power-tittxt)
-www.naver.com###newsstand ~ #feed.id_cargame .feed_box:has(span[class^="HighlightedColumnView-module__tag_ad_"])
-www.naver.com###root div[class^="Layout-module__content_"]:has(iframe[src^="https://shopsquare.naver.com/"])
-www.naver.com##div[class^="Layout-module__content_area_"]:has(> div[class*="_banner_"])
 tftps.gg###content-container > div[class*=" "]:has(> .vm-placement)
 tftps.gg###top-area + div[class*=" "] > div[class*=" "]:not([id]):has(> .vm-placement)
 tftps.gg###top-area div[class*=" "]:has(> .vm-placement)
@@ -563,14 +582,12 @@ newsnjoy.or.kr###article-view.mobile .wrapper > .clearfix
 newsnjoy.or.kr###leftFloat
 tenbizt.com##div[class*="-adsense-"]
 ohmynews.com,g-enews.*##div[id^="tdn_"][style*="height:"]
-search.naver.com##div[id^="power_link_together_"]
 maple.gg##.container-content div[class*=" "]:has(> div[id^="div-gpt-ad-"]):not(:has(*[class]:not([id])))
 m.10000recipe.com##.sp_pdt_wrap
 ygosu.com##div[id^="clickmon_"]
 m.health.chosun.com###content ~ .edit_bottom li:has(.li_ad)
 e-himart.co.kr##div[id*="Banner"]:not(:is(#mainNewBanner, .hm-main__slide-new))
 humorpick.com##.view-mobile div[class*="margin-"]:has(#main_bn)
-shopping.naver.com##div[id$="-TREND_SHOP_V2"]
 mksports.co.kr##.read_txt> div[id^="slot"]
 m.gmarket.co.kr##.ReactVirtualized__Grid__innerScrollContainer .box__banner-wrap > .box__banner--today
 m.gmarket.co.kr##.box__banner-single > .box__inner
@@ -595,7 +612,6 @@ soccerline.kr###container ~ div[style^="width:"][style*="height:"].mobile
 ssodam.com##.visible-ad
 www.edaily.co.kr###edailywrap > #headers ~ div[style*="height: "]
 inven.co.kr##article > div[style].banner
-m.comic.naver.com##.band_banner
 buly.kr##.modal > #pop_modal
 mobile.missyusa.com##.div_banner
 app.dcinside.com,m.dcinside.com##*[class^="adv-group"]
@@ -634,7 +650,6 @@ busan.com##.wcms_side div[style^="padding-top:"].aside div[class^="banner_"] + .
 busan.com##.wcms_side div[style^="padding-top:"].aside div[class$="_ad"] + .h20 + .line
 boannews.com##iframe[src^="/media/include/media_view_banner.asp"]
 healtho.co.kr##.doc03_wrap > .doc03
-search.naver.com##div:is(._pl_section, ._bz_section, .sc_new).ad_section
 wadiz.kr##div[class^="RecommendationMobile_cardWrapper_"] > a[class^="MainBannerV2_container_"][data-promo-name]
 wadiz.kr##div[class^="KeyVisualBanner_container_"]
 ppss.kr##ad-shield-ads
@@ -645,7 +660,6 @@ m.mydaily.co.kr##.article_view ~ div[style^="text-align:"].clean_banner +.h50
 emmaru.com##.SubInforDiv_article table ~ div[style^="padding:"][align="center"]
 koreatimes.com##div[class^="bn_"]:not([class*=" "])
 a-ha.io##div[class^="teads-"]
-cafe.naver.com##div.ArticleFormBanner:has(> a[href^="https://link.coupang.com"])
 m.yna.co.kr##.hidden-obj ~ aside[class^="aside-box"].bg11
 m.yna.co.kr##section[class^="box-type"].bg11 ul[class^="list"] > li[class^="aside-box"]
 www.coupang.com###srp-bottom-carousel-dco-contaner
@@ -700,7 +714,6 @@ dt.co.kr##iframe[src*="dt.co.kr/ad.html"]
 itempage3.auction.co.kr###content > div[class^="ad_"] *
 m.gamechosun.co.kr##div[id*="_banner"]
 nocutnews.co.kr##div[data-id*="-ad-"]
-www.naver.com##a[class*="_banner_"]
 m.yna.co.kr###container > div[class^="content"] > section[id^="detailHotnews"] ~ aside[class^="aside-box"][class$="bg11"]
 khan.co.kr##iframe[src*="//adv.khan.co.kr/"]
 mitem.auction.co.kr##div[class*="_banner--ad-"]
@@ -780,7 +793,6 @@ m.ygosu.com##.container > div[style*="height:"]
 ygosu.com###contain > div[style*="margin-bottom:"]
 coolenjoy.net##div[id^="carousel_"] a:is([target="_blank"], [href^="https://coolenjoy.net/bbs/point/"])
 te31.com##div[style^="width:"][class="adsbygoogle"]
-m.search.naver.com##._shopAdRoot
 te31.com##.content > .nextbr ~ div[style^="min-height:"]
 te31.com###content > div[style*="width:"]
 te31.com##.touch_none ~ div[style^="min-height:"].bd_back
@@ -826,7 +838,6 @@ clien.net##.nav_container > div[id$="_content"][class^="content_"] .section_list
 clien.net##.nav_content > div[id$="_content"][class^="content_"] div[class^="post_"] > div[class^="view_center_"]
 bera.world,1412.live##div[style].fancybox-type-inline
 jjang0u.com##article[class*="-banner"]
-msearch.shopping.naver.com##div[class^="products_search_list"] div[class^="adProduct_"][id*="lst_"]
 22st.net###googleTop
 meeco.kr##html[class*="mobile"] .list_document li:not([class])
 compuzone.co.kr##ul[id*="_ad_"]
@@ -940,7 +951,6 @@ m.ibric.org##.row > div[class][id=""] ~ #Contents ~ a[href*="Board=enterprise"] 
 m.ibric.org##.row > div[class][id=""] ~ #Contents ~ a[href*="?Board=enterprise"]
 m.ibric.org##.row > div[class][id=""] ~ #Contents ~ div[style]
 m.ibric.org###TopAddFrame
-blog.naver.com###ssp-adpost
 ujnews.co.kr###navigation-cnt > div[style*=" "]:not([style*="margin-bottom:"])
 ujnews.co.kr###viewConts > div[id^="articleBody"]
 popco.net##div[class$="_ban"]
@@ -991,7 +1001,6 @@ cineaste.co.kr##.container > div[style][id]
 ohmynews.com,m.cafe.daum.net,shopping.naver.com,isplus.com##div[id$="Ad"]
 idaegu.com###wrap_index ~ div[style]
 datanews.co.kr##a[href][target="_blank"] > img[src^="/data/banner/"]
-m.search.naver.com##.sc._pwl_video_container
 yna.co.kr##aside[class*="-ad-"]
 coinreaders.com,newstomato.com,shinmoongo.net,m.weekly.khan.co.kr##div[class$="_bn"]
 dbr.donga.com###overlay
@@ -1060,8 +1069,6 @@ okky.kr##main div[class*="space-"].hidden.flex-none
 pinpointnews.co.kr###article-view div[style].float-center .clearfix > div[class^="box-margin"]
 pinpointnews.co.kr###article-view div[style].float-center .clearfix > center[style]
 news.nate.com##.thisTimeNews > div[class^="bn"]
-search.naver.com##.brand_search
-m.search.naver.com##section[class*="ad_"]
 ddaily.co.kr##.space_layout ~ div[class^="section_"] > div:not([style*="solid"]) + div[style]:not([class])
 yonhapnewstv.co.kr,infoloop.co.kr,wikidocs.net,kr-weathernews.com,view.nate.com,sportsseoul.com,enuri.com,newdaily.co.kr,koreatimes.net,nzkoreapost.com##div[class*="-ad-"]
 loawa.com##a[target="_blank"][data-href][data-banner-statics]
@@ -1205,7 +1212,6 @@ khgames.co.kr##div[data-sticky].sticky > .side-panel
 tipsandtrickskorea.com##.thecontent > .in-article-container
 tipsandtrickskorea.com##aside#sidebar > div[id^="text-"]
 reurl.kr##a[onclick^="go_banner"]
-m.comic.naver.com###ct div[class^="ly_"]
 m.nocutnews.co.kr###pnlContainer .con_b >.ct_box:not([style])
 fmkorea.com###sidebar div[style^="height:"]:not(.li)
 te31.com###contentmemo ~ .adsbygoogle > div[style^="background-color:"]
@@ -1303,7 +1309,6 @@ sportalkorea.com##p[class^="ad_"]
 soccerline.kr,sportalkorea.com##div[class][data-ad][style]
 sportalkorea.com##div[id^="topAd"]
 ppomppu.co.kr##body .contents .container .topSub-nav
-www.naver.com##div[id^="veta_"]
 newautopost.co.kr,munhwa.com,ppomppu.co.kr,starnewskorea.com,mimint.co.kr,bada.io,arca.live##div.ad
 ohmynews.com###div10Sticky
 ohmynews.com##div[class^="AD-"]
@@ -1421,7 +1426,6 @@ hwbattle.com###aside > #partner
 hwbattle.com##div[id$="_sponser"]
 hwbattle.com##div[id^="Aside"][id$="Event"]
 bodnara.co.kr##iframe[src^="/advert/advert.php"]
-m.naver.com###MM_aside_smartad_container
 windowsforum.kr##a[href^="https://www.dothome.co.kr/ad/"][target="new"]
 pann.nate.com##.sidearea.talktalk > .sideiframe
 mydaily.co.kr,chzzkban.xyz,dundam.xyz,ddengle.com,thisisgame.com##div[id^="ad-"]
@@ -1432,7 +1436,6 @@ dschool.co.kr##.mdt1
 dschool.co.kr##.fvr
 dschool.co.kr##.btop
 ddanzi.com##.add_display
-m.naver.com##.ISSUE-BANNER-AD
 itcm.co.kr##.top-owl.owl-carousel
 mule.co.kr##.header-center.cf > .header-center-imgbox > a > img[src*="//cdn.mule.co.kr/data/original/"]
 mule.co.kr##div[class^="section-"][class$="-ad"]
@@ -1447,7 +1450,6 @@ principlesofknowledge.kr,postshare.co.kr###hd_pop
 postshare.co.kr##div[id^="adMall_popup_"]
 postshare.co.kr##body > div[class^="brand-"]
 postshare.co.kr##.addot-wrapper
-m.naver.com##div.brick-vowel > div[data-block-code="AD-SMART-CHANNEL"].MM_DA_SMARTCHANNEL
 m.coupang.com##.plp-default__item.search-product__cmg-badge
 m.coupang.com##div[data-page-type="brandSDP"][id$="carousel-products"]
 slist.kr##.ad-template
@@ -1456,7 +1458,6 @@ fow.kr##.neo_top_center
 ggoorr.net###content > div.bd > div.bd_lst_wrp > center
 ggoorr.net##.content > div.bd > div.clear > div > center
 ggoorr.net##.side > .widget_div > .content > center
-comic.naver.com##[id^="flex_ad_"]
 bera.world,1412.live##.custom_code.board_top
 news.appstory.co.kr###shopping_wrap
 news.appstory.co.kr##a[href*="//wrd.appstory.co.kr/rd.flad?"]
@@ -1467,7 +1468,6 @@ daum.net##iframe[src^="//shop-redapi.daum.net/red-apigate/daumtop/"]
 thebell.co.kr##a[onclick^="goAD"][onclick$="()"]
 search.daum.net###splinkColl
 search.daum.net##.adLinkColl
-pcmap.place.naver.com###_pcmap_list_scroll_container > ul > li[data-laim-exp-id="undefined*e"]
 map.kakao.com##ul[id="info.search.place.list"] > li.AdItem
 dcnewsj.joins.com##div[class^="ab_ad"]
 kyeongin.com,sir.kr,catnews.net,m.coupang.com,kidkids.net,elle.co.kr,pushoong.com,epnc.co.kr,all-mice.co.kr,hwbattle.com,mbn.co.kr##div[id$="_banner"]
