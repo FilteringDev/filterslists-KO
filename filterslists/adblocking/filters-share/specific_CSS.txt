@@ -1,11 +1,3 @@
-! chzzk.naver.com
-chzzk.naver.com#$##viewport-box + div[data-nlog-area="home_top_skin"]:has(> a[href^="https://chzzk.naver.com/home/sports/"]) { display: none !important; }
-chzzk.naver.com#$##header { transform: initial !important; }
-chzzk.naver.com#$##layout-body { padding-top: 0 !important; height: 100% !important; }
-chzzk.naver.com#$##layout-body > div[class^="_container_"] > section > div[class^="_filter_"] { top: 51px !important; }
-chzzk.naver.com#$##layout-body > div[class^="_container_"] > section > div[class^="_tab_"] { top: 51px !important; }
-chzzk.naver.com#$##layout-body > div[class^="_container_"] > section > main > div[class^="_wrapper_"] { top: 124px !important; }
-chzzk.naver.com#$##layout-body > div[class^="_container_"] > section > div[class^="_area_"] > div[role="tabpanel"] > header { top: 94px !important; }
 !
 zum.com#$#.widget_container { min-height: auto !important; }
 joinsmediacanada.com#$##container.highChk { width: 100% !important; }
@@ -22,7 +14,6 @@ damoang.net#$#.mb-6.grid-cols-1.gap-4.sm\:grid-cols-3 { grid-template-columns: a
 m.bustago.or.kr#$#.InquiryList { height: 100% !important; }
 dundam.xyz#$#.today-grade { width: 100% !important; }
 start.klauncher.kr#$#.main-content { width: calc(100vw - 220px) !important; }
-m.naver.com#$#.wrap.id_search .comp_container { margin-top: 0px !important; }
 lol.ps#$#div[class*="w-full min-w-[280px] pt-10"] > .p-4.pb-0 div[class*="max-w-[480px]"] { width: 100% !important; max-width: none !important; }
 lol.ps#$##summoner-name-header-container { width: 100% !important; }
 2798731938.zigcou.com#$#.relative > .z-0 { display: none !important; }
@@ -197,10 +188,8 @@ www.ebs.co.kr#$#.ebs_item .inner > div[class] { width: 50% !important; }
 megabox.co.kr#$#header.main-header { top: 0px !important; }
 edit.incruit.com#$#.errorlay .new-login-warp { padding-top: 20px !important; margin-left: calc(50% - 232.5px) !important; }
 m.nocutnews.co.kr#$##pnlContainer .con_b > .reply_b { margin: 0px auto !important; }
-kin.naver.com#$#.wrap_home .section_spot { width: 100% !important; }
 kin.naver.com#$#.wrap_home .section_spot .best_qna_wrap { width: 100% !important; }
 te31.com#$##contentmemo ~ .adsbygoogle > div[style^="font-size:"] { width: 100% !important; }
-news.naver.com#$##section_body { border-top: none !important; }
 sso.pping.kr#$#.content_join { margin-left: calc(50% - 200px) !important; }
 edufindkorea.com#$##body_wrap > #body_main > div[style]:nth-child(1), #body_wrap > #body_main > div[style]:nth-child(3) { width: calc(50% - 5px) !important; }
 bbs.ruliweb.com#$##board_read .board_main_top .member_reward_wrapper { margin-top: 20px !important; float: right !important; margin-right: 20px !important; }
