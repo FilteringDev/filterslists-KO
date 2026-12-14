@@ -931,6 +931,7 @@ ipokergosu.com/banner/$domain=pokergosu.com
 ||newxtoon*.com/build/assets/home-ad-popups$domain=/newxtoon[0-9]+\.com/
 ! aglint-disable-next-line no-invalid-modifiers
 ||quicksharefiles.*/ads/$domain=/newxtoon[0-9]+\.com/
+||apisvc11.com/data/banner/$domain=/tvhot[0-9]+\.com/
 ||kotbc2.com/storage/banners/$image
 ! aglint-disable-next-line no-invalid-modifiers
 /^https:\/\/diksds\.speedwebgo\.com\/[0-9]+\/[0-9]+\/[0-9]+\/[0-9]+\.gif/$domain=/blacktoon[0-9]+\.com/
