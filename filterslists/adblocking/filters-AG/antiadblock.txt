@@ -123,11 +123,6 @@ dicoall.com#@##AD_Top
 dicoall.com#@##homead
 dicoall.com#@##ad-lead
 dicoall.com#@##rightAd
-! bser-koroshi.vercel.app
-!#safari_cb_affinity(privacy)
-! aglint-disable-next-line no-invalid-modifiers
-@@||bser-koroshi.vercel.app/_vercel/insights/script.js$domain=bser-koroshi.vercel.app,xmlhttprequest
-!#safari_cb_affinity
 ! windowsforum.kr
 windowsforum.kr#%#//scriptlet('prevent-addEventListener', 'load', 'banner.offsetHeight')
 ! .text_ads
