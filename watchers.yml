@@ -42,3 +42,5 @@ sites:
     last_known_mirror: toonkor.net
   Kotbc (kotbc*.com):
     last_known_mirror: kotbc2.com
+  TVHOT (tvhot*.com):
+    last_known_mirror: tvhot2.com
