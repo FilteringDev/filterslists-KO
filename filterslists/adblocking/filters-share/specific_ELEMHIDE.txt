@@ -1533,6 +1533,7 @@ kio.ac##main > div:has(> div > div > a > img)
 !
 ! DOMAIN-REFRESHER: START
 !
+[$domain=/tvtok[0-9]+\.com/]##.addr-pop
 [$domain=/^tvhot[0-9]+\.com/]##a[href^="/b.php"]
 kotbc2.com##.banner-area-main
 toonkor.net##.col-md-12.mobile-banner

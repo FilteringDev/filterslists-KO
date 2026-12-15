@@ -44,3 +44,6 @@ sites:
     last_known_mirror: kotbc2.com
   TVHOT (tvhot*.com):
     last_known_mirror: tvhot2.com
+  TVTok (tvtok*.com):
+    last_known_mirror: tvtok15.com
+    success_since: 2026-12-15 12:20
