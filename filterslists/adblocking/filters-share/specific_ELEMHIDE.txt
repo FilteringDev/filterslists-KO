@@ -153,6 +153,7 @@ dpg.danawa.com###danawa-gnb-banner
 m.danawa.com##.goods-list__ad
 danawa.com###danawa_main_container > .main-top > .main-top__center > .main-middlebnr
 !
+hankookilbo.com##main .min-h-\[70px\].md\:min-h-\[20px\]
 daangn.com##li:has(a[rel~="sponsored"])
 www.webtoonguide.com###ti-banner-div
 www.aladin.co.kr###w_t_event
