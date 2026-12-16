@@ -153,6 +153,7 @@ dpg.danawa.com###danawa-gnb-banner
 m.danawa.com##.goods-list__ad
 danawa.com###danawa_main_container > .main-top > .main-top__center > .main-middlebnr
 !
+m.ruliweb.com##.board_main .user_view_target ~ .row:not(:has(.source_url))
 te31.com###cf-te31-main-rectangle[data-cf-media-slot^="slot_"]
 te31.com###bbs > table[style^="min-height:"][style*="border-left:"]:has(td[style^="padding:"])
 te31.com##div[id^="cf-te31-"]
