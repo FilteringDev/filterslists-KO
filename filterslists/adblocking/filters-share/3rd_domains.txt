@@ -1,3 +1,4 @@
+||media.by.camp^$third-party
 ||tblcontent.com^
 ||elementunit.com^$third-party
 ||mixtower.net^
