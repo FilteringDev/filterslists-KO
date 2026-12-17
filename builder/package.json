@@ -8,7 +8,7 @@
     "test": "ava"
   },
   "devDependencies": {
-    "@adguard/agtree": "^4.1.1",
+    "@adguard/agtree": "^5.0.1",
     "@npmcli/package-json": "^8.0.0",
     "@types/node": "^26.6.6",
     "@types/npmcli__package-json": "^4.0.4",
