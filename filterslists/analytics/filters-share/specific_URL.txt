@@ -1,3 +1,5 @@
+||tenbizt.com/w3v
+||tenbizt.com/wp-content/mu-plugins/pvc-fast/count.php
 ||api.chzzk.naver.com/service/live-status
 ||webtoonguide.com/ko/api-v2/tracking/$xmlhttprequest
 ||assets.011st.com/js/analytics/$script
