@@ -31,6 +31,8 @@ spotvnow.co.kr##+js(no-fetch-if, imasdk.googleapis.com/js/sdkloader/ima3.js)
 spotvnow.co.kr##+js(no-xhr-if, pagead2.googlesyndication.com/pagead/js/adsbygoogle.js)
 spotvnow.co.kr##+js(no-fetch-if, pagead2.googlesyndication.com/pagead/js/adsbygoogle.js)
 ! aagag.com
+aagag.com##+js(trusted-prevent-xhr, pagead2.googlesyndication.com/pagead/js/adsbygoogle.js, join:;;length:8000-10000;;google)
+aagag.com##+js(trusted-prevent-xhr, ssl.pstatic.net/tveta/libs/glad/prod/gfp-core.js, join:;;length:8000-10000;;naver.com)
 aagag.com#@#ins.adsbygoogle[data-ad-slot]
 aagag.com#$#.la { height: 75px !important; width: 75px !important; visibility: hidden !important; }
 ! aglint-disable-next-line no-invalid-modifiers

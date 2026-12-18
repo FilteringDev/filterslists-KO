@@ -23,6 +23,7 @@ dicoall.com#@##homead
 dicoall.com#@##ad-lead
 dicoall.com#@##rightAd
 !
+@@||ssl.pstatic.net/tveta/libs/glad/prod/gfp-core.js$domain=aagag.com,xmlhttprequest
 ||kkutugame.kr/*/adblock-gate.
 cpsp.kr#@#.adsbox
 cpsp.kr#@#.ad-banner
