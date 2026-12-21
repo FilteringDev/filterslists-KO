@@ -1,12 +1,12 @@
-||tvtok*.com/api/banners$domain=tvtok15.com|tvtok16.com|tvtok17.com|tvtok18.com|tvtok19.com|tvtok20.com|tvtok21.com|tvtok22.com|tvtok23.com|tvtok24.com|tvtok25.com
-||tvtok*.com/popup-$domain=tvtok15.com|tvtok16.com|tvtok17.com|tvtok18.com|tvtok19.com|tvtok20.com|tvtok21.com|tvtok22.com|tvtok23.com|tvtok24.com|tvtok25.com
-/embed/play-ads$domain=tvtok15.com|tvtok16.com|tvtok17.com|tvtok18.com|tvtok19.com|tvtok20.com|tvtok21.com|tvtok22.com|tvtok23.com|tvtok24.com|tvtok25.com
-tvtok15.com,tvtok16.com,tvtok17.com,tvtok18.com,tvtok19.com,tvtok20.com,tvtok21.com,tvtok22.com,tvtok23.com,tvtok24.com,tvtok25.com##.addr-pop
-tvhot2.com,tvhot3.com,tvhot4.com,tvhot5.com,tvhot6.com,tvhot7.com,tvhot8.com,tvhot9.com,tvhot10.com,tvhot11.com,tvhot12.com##a[href^="/b.php"]
-||apisvc*.com/data/banner/$domain=tvhot2.com|tvhot3.com|tvhot4.com|tvhot5.com|tvhot6.com|tvhot7.com|tvhot8.com|tvhot9.com|tvhot10.com|tvhot11.com|tvhot12.com
+||tvtok*.com/api/banners$domain=tvtok16.com
+||tvtok*.com/popup-$domain=tvtok16.com
+/embed/play-ads$domain=tvtok16.com
+tvtok16.com##.addr-pop
+tvhot11.com##a[href^="/b.php"]
+||apisvc*.com/data/banner/$domain=tvhot11.com
 ||newxtoon*.com/build/assets/home-ad-popups$domain=newxtoon5.com|newxtoon6.com|newxtoon7.com|newxtoon8.com|newxtoon9.com|newxtoon10.com|newxtoon11.com|newxtoon12.com|newxtoon13.com
 |||quicksharefiles.*/ads/$domain=newxtoon5.com|newxtoon6.com|newxtoon7.com|newxtoon8.com|newxtoon9.com|newxtoon10.com|newxtoon11.com|newxtoon12.com|newxtoon13.com
-||hoohootv*.*/static/bnner/$domain=hoohootv348.xyz
+||hoohootv*.*/static/bnner/$domain=hoohootv381.xyz
 blacktoon510.com,blacktoon511.com,blacktoon512.com,blacktoon513.com,blacktoon514.com,blacktoon515.com,blacktoon516.com,blacktoon517.com,blacktoon518.com,blacktoon519.com,blacktoon520.com,blacktoon521.com##.banner.container > .row > .col-6
 blacktoon510.com,blacktoon511.com,blacktoon512.com,blacktoon513.com,blacktoon514.com,blacktoon515.com,blacktoon516.com,blacktoon517.com,blacktoon518.com,blacktoon519.com,blacktoon520.com,blacktoon521.com##.toon-viewer .col-12[style^="padding:"]
 blacktoon510.com,blacktoon511.com,blacktoon512.com,blacktoon513.com,blacktoon514.com,blacktoon515.com,blacktoon516.com,blacktoon517.com,blacktoon518.com,blacktoon519.com,blacktoon520.com,blacktoon521.com#?#.alert.alert-danger:has(> a:contains([AD]))
@@ -18,11 +18,11 @@ anilife1.tv,anilife2.tv,anilife3.tv,anilife4.tv,anilife5.tv,anilife6.tv,anilife7
 /\/data\/apms\/banner\//$domain=newto65.com
 /\/data\/apms\/banner\//$domain=bookto05.com|bookto06.com|bookto07.com|bookto08.com|bookto09.com|bookto10.com|bookto11.com|bookto12.com|bookto13.com|bookto14.com|bookto15.com|bookto16.com
 /^https:\/\/[a-z0-9-]+\.[a-z0-9-]+\/[a-z0-9-_]+\./$image,domain=wfwf492.com
-/^https:\/\/(www\.)?yako[0-9]+\.com\/upload\/banner\//$domain=yadongkorea12.com
+/^https:\/\/(www\.)?yako[0-9]+\.com\/upload\/banner\//$domain=yadongkorea23.com
 ||i.imgur.com^$domain=torrentqq381.com|torrentqq382.com|torrentqq383.com|torrentqq384.com|torrentqq385.com|torrentqq386.com|torrentqq387.com|torrentqq388.com|torrentqq389.com
-torrentbot268.site##a[href^="/go/"][target="_blank"]
-torrentbot268.site##div[id^="ad_"]
+torrentbot271.site##a[href^="/go/"][target="_blank"]
+torrentbot271.site##div[id^="ad_"]
 ||i.imgur.com^$domain=torrentqq418.com
 torrentqq418.com##.row-banner
 torrentqq418.com##.at-banner
-/^https:\/\/nooo[0-9]+\.tv\/theme\/renew\/img\/banner\//$domain=nooo39.tv
+/^https:\/\/nooo[0-9]+\.tv\/theme\/renew\/img\/banner\//$domain=nooo45.tv

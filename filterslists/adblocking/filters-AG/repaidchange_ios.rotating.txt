@@ -1,9 +1,9 @@
-||tvtok*.com/api/banners$domain=tvtok15.com|tvtok16.com|tvtok17.com|tvtok18.com|tvtok19.com|tvtok20.com|tvtok21.com|tvtok22.com|tvtok23.com|tvtok24.com|tvtok25.com
-||tvtok*.com/popup-$domain=tvtok15.com|tvtok16.com|tvtok17.com|tvtok18.com|tvtok19.com|tvtok20.com|tvtok21.com|tvtok22.com|tvtok23.com|tvtok24.com|tvtok25.com
-/embed/play-ads$domain=tvtok15.com|tvtok16.com|tvtok17.com|tvtok18.com|tvtok19.com|tvtok20.com|tvtok21.com|tvtok22.com|tvtok23.com|tvtok24.com|tvtok25.com
-tvtok15.com,tvtok16.com,tvtok17.com,tvtok18.com,tvtok19.com,tvtok20.com,tvtok21.com,tvtok22.com,tvtok23.com,tvtok24.com,tvtok25.com##.addr-pop
-tvhot2.com,tvhot3.com,tvhot4.com,tvhot5.com,tvhot6.com,tvhot7.com,tvhot8.com,tvhot9.com,tvhot10.com,tvhot11.com,tvhot12.com##a[href^="/b.php"]
-||apisvc*.com/data/banner/$domain=tvhot2.com|tvhot3.com|tvhot4.com|tvhot5.com|tvhot6.com|tvhot7.com|tvhot8.com|tvhot9.com|tvhot10.com|tvhot11.com|tvhot12.com
+||tvtok*.com/api/banners$domain=tvtok16.com
+||tvtok*.com/popup-$domain=tvtok16.com
+/embed/play-ads$domain=tvtok16.com
+tvtok16.com##.addr-pop
+tvhot11.com##a[href^="/b.php"]
+||apisvc*.com/data/banner/$domain=tvhot11.com
 ||newxtoon*.com/build/assets/home-ad-popups$domain=newxtoon5.com|newxtoon6.com|newxtoon7.com|newxtoon8.com|newxtoon9.com|newxtoon10.com|newxtoon11.com|newxtoon12.com|newxtoon13.com
 |||quicksharefiles.*/ads/$domain=newxtoon5.com|newxtoon6.com|newxtoon7.com|newxtoon8.com|newxtoon9.com|newxtoon10.com|newxtoon11.com|newxtoon12.com|newxtoon13.com
 blacktoon510.com,blacktoon511.com,blacktoon512.com,blacktoon513.com,blacktoon514.com,blacktoon515.com,blacktoon516.com,blacktoon517.com,blacktoon518.com,blacktoon519.com,blacktoon520.com,blacktoon521.com##.banner.container > .row > .col-6
@@ -15,5 +15,5 @@ blacktoon510.com,blacktoon511.com,blacktoon512.com,blacktoon513.com,blacktoon514
 linkbbg8.com##[style="margin-bottom: 20px;"].row.row-15
 linkbbg8.com##.basic-banner.row.row-10
 linkbbg8.com##.board-tail-banner
-||hoohootv*.*/static/bnner/$domain=hoohootv348.xyz
-/^https:\/\/nooo[0-9]+\.tv\/theme\/renew\/img\/banner\//$domain=nooo39.tv
+||hoohootv*.*/static/bnner/$domain=hoohootv381.xyz
+/^https:\/\/nooo[0-9]+\.tv\/theme\/renew\/img\/banner\//$domain=nooo45.tv

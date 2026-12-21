@@ -4,14 +4,16 @@ sites:
     success_since: 2026-09-08 21:31
   Manatoki (manatoki*.net):
     last_known_mirror: linkbbg8.com
-    success_since: 2026-09-27 21:45
+    failed_since: 2026-12-21 04:04
+    failed_days: 0
+    potentially_dead: true
   Hoohoo TV (hoohootv*.xyz):
-    last_known_mirror: hoohootv348.xyz
+    last_known_mirror: hoohootv381.xyz
     accept_antibot: true
-    success_since: 2026-11-27 12:51
+    success_since: 2026-12-21 04:04
   Nooo (nooo*.tv):
-    last_known_mirror: nooo39.tv
-    success_since: 2026-11-03 23:49
+    last_known_mirror: nooo45.tv
+    success_since: 2026-12-21 04:04
   Mato (mato*.com):
     last_known_mirror: mato110.com
     success_since: 2026-08-20 06:59
@@ -25,25 +27,30 @@ sites:
     pattern_changed: true
     non_pattern_mirror: t.me
     failed_since: 2026-08-20 19:27
-    failed_days: 76
+    failed_days: 123
     potentially_dead: true
   Yako (yako*.com):
-    last_known_mirror: yadongkorea12.com
-    success_since: 2026-11-03 23:49
+    last_known_mirror: yadongkorea23.com
+    success_since: 2026-12-21 04:04
   TorrentQQ (torrentqq*.com):
     last_known_mirror: torrentqq418.com
     accept_antibot: true
     success_since: 2026-08-25 13:42
   TorrentBot (torrentbot*.site):
-    last_known_mirror: torrentbot268.site
+    last_known_mirror: torrentbot271.site
     accept_antibot: true
-    success_since: 2026-11-03 23:49
+    success_since: 2026-12-21 04:04
   ToonKor (toonkor.*):
     last_known_mirror: toonkor.net
+    success_since: 2026-12-21 04:04
   Kotbc (kotbc*.com):
     last_known_mirror: kotbc2.com
+    failed_since: 2026-12-21 04:04
+    failed_days: 0
+    potentially_dead: true
   TVHOT (tvhot*.com):
-    last_known_mirror: tvhot2.com
+    last_known_mirror: tvhot11.com
+    success_since: 2026-12-21 04:04
   TVTok (tvtok*.com):
-    last_known_mirror: tvtok15.com
-    success_since: 2026-12-15 12:20
+    last_known_mirror: tvtok16.com
+    success_since: 2026-12-21 04:04
