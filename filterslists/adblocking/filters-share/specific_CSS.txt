@@ -6,6 +6,8 @@ www.naver.com#$#div[class^="Layout-module_"] #newsstand { margin-top: 0px !impor
 www.naver.com#$##topSearchWrap { padding-bottom: 50px !important; }
 kin.naver.com#$#.wrap_home .section_spot .best_qna_wrap { width: 100% !important; }
 !
+m.dcinside.com#$#.fld-sch .ipt-sch::placeholder { display: none !important; color: transparent !important; opacity: 0 !important; }
+m.dcinside.com#$#.fld-sch .sp-ad { display: none !important; }
 zum.com#$#.widget_container { min-height: auto !important; }
 joinsmediacanada.com#$##container.highChk { width: 100% !important; }
 quasarzone.com#$#.sponsor-banner-layer-container { width: 0px !important; }
