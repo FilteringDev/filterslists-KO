@@ -21,7 +21,7 @@
   },
   "dependencies": {
     "@actions/core": "^3.0.1",
-    "@adguard/agtree": "^4.1.1",
+    "@adguard/agtree": "^5.0.1",
     "@npmcli/package-json": "^8.0.0",
     "@octokit/rest": "^22.0.1",
     "@structured-world/structured-public-domains": "^0.0.48",
