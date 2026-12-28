@@ -15,7 +15,6 @@ blacktoon571.com,blacktoon572.com,blacktoon573.com,blacktoon574.com,blacktoon575
 anilife1.tv,anilife2.tv,anilife3.tv,anilife4.tv,anilife5.tv,anilife6.tv,anilife7.tv,anilife8.tv,anilife9.tv,anilife10.tv,anilife11.tv,anilife12.tv,anilife13.tv,anilife14.tv##*[class^="partner-banner-"]
 /^https:\/\/anilife[0-9]+\.tv\/tvwiki-banners\//$domain=anilife1.tv|anilife2.tv|anilife3.tv|anilife4.tv|anilife5.tv|anilife6.tv|anilife7.tv|anilife8.tv|anilife9.tv|anilife10.tv|anilife11.tv|anilife12.tv|anilife13.tv|anilife14.tv
 /\/data\/apms\/banner\//$domain=newto65.com
-/\/data\/apms\/banner\//$domain=bookto05.com|bookto06.com|bookto07.com|bookto08.com|bookto09.com|bookto10.com|bookto11.com|bookto12.com|bookto13.com|bookto14.com|bookto15.com|bookto16.com
 /^https:\/\/[a-z0-9-]+\.[a-z0-9-]+\/[a-z0-9-_]+\./$image,domain=wfwf568.com
 ||i.imgur.com^$domain=torrentqq381.com|torrentqq382.com|torrentqq383.com|torrentqq384.com|torrentqq385.com|torrentqq386.com|torrentqq387.com|torrentqq388.com|torrentqq389.com
 torrentbot274.site##a[href^="/go/"][target="_blank"]
