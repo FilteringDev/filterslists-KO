@@ -30,7 +30,7 @@ jobs:
         run: |
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
           git config --global user.name "github-actions[bot]"
-      - uses: Alex-302/RotatingDomainsChecker@dec72766c10eb1d36ccb60a6e0593aa9bc6561d2
+      - uses: Alex-302/RotatingDomainsChecker@901d6a478b8750da717e91ecc79484a9af8e19ee
         id: checker
         with:
           mode: ${{ github.event.inputs.mode || '' }}

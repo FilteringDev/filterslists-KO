@@ -1,56 +1,45 @@
 sites:
   WFWF (wfwf*.com):
-    last_known_mirror: wfwf492.com
-    success_since: 2026-09-08 21:31
+    last_known_mirror: wfwf568.com
+    accept_antibot: true
   Manatoki (manatoki*.net):
     last_known_mirror: linkbbg8.com
     failed_since: 2026-12-21 04:04
-    failed_days: 0
+    failed_days: 8
     potentially_dead: true
   Hoohoo TV (hoohootv*.xyz):
     last_known_mirror: hoohootv381.xyz
     accept_antibot: true
     success_since: 2026-12-21 04:04
   Nooo (nooo*.tv):
-    last_known_mirror: nooo45.tv
-    success_since: 2026-12-21 04:04
-  Mato (mato*.com):
-    last_known_mirror: mato110.com
-    success_since: 2026-08-20 06:59
+    last_known_mirror: nooo46.tv
+    success_since: 2026-12-28 04:53
   Newto (newto*.com):
     last_known_mirror: newto65.com
     success_since: 2026-08-20 06:59
-  Bookto (bookto*.com):
-    last_known_mirror: bookto16.com
-    heuristic_history:
-      - bookto16.com
     pattern_changed: true
     non_pattern_mirror: t.me
     failed_since: 2026-08-20 19:27
-    failed_days: 123
+    failed_days: 130
     potentially_dead: true
-  Yako (yako*.com):
-    last_known_mirror: yadongkorea23.com
-    success_since: 2026-12-21 04:04
   TorrentQQ (torrentqq*.com):
     last_known_mirror: torrentqq418.com
     accept_antibot: true
     success_since: 2026-08-25 13:42
   TorrentBot (torrentbot*.site):
-    last_known_mirror: torrentbot271.site
+    last_known_mirror: torrentbot274.site
     accept_antibot: true
-    success_since: 2026-12-21 04:04
   ToonKor (toonkor.*):
     last_known_mirror: toonkor.net
     success_since: 2026-12-21 04:04
   Kotbc (kotbc*.com):
     last_known_mirror: kotbc2.com
     failed_since: 2026-12-21 04:04
-    failed_days: 0
+    failed_days: 8
     potentially_dead: true
   TVHOT (tvhot*.com):
     last_known_mirror: tvhot11.com
     success_since: 2026-12-21 04:04
   TVTok (tvtok*.com):
-    last_known_mirror: tvtok16.com
-    success_since: 2026-12-21 04:04
+    last_known_mirror: tvtok18.com
+    success_since: 2026-12-28 04:53
