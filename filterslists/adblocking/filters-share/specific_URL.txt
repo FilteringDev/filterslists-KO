@@ -1,6 +1,7 @@
 ! naver.com
 ||ssl.pstatic.net/sstatic/fe/sfe/whale-dl-banner/$script,domain=search.naver.com
 ! danawa.com
+||danawa.com/api/info/ad-slots
 ||search.danawa.com/api/proxy/search/api/ad/
 ||search.danawa.com/js/elevenStAd.min.js
 ||img.danawa.com/img/m/prod/ajungdang_banner/
