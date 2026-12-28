@@ -1,7 +1,7 @@
 sites:
   WFWF (wfwf*.com):
-    last_known_mirror: wfwf492.com
-    success_since: 2026-09-08 21:31
+    last_known_mirror: wfwf568.com
+    accept_antibot: true
   Manatoki (manatoki*.net):
     last_known_mirror: linkbbg8.com
     failed_since: 2026-12-21 04:04
@@ -31,9 +31,8 @@ sites:
     accept_antibot: true
     success_since: 2026-08-25 13:42
   TorrentBot (torrentbot*.site):
-    last_known_mirror: torrentbot272.site
+    last_known_mirror: torrentbot274.site
     accept_antibot: true
-    success_since: 2026-12-28 04:53
   ToonKor (toonkor.*):
     last_known_mirror: toonkor.net
     success_since: 2026-12-21 04:04
