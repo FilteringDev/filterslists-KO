@@ -14,9 +14,6 @@ sites:
   Nooo (nooo*.tv):
     last_known_mirror: nooo46.tv
     success_since: 2026-12-28 04:53
-  Mato (mato*.com):
-    last_known_mirror: mato110.com
-    success_since: 2026-08-20 06:59
   Newto (newto*.com):
     last_known_mirror: newto65.com
     success_since: 2026-08-20 06:59
