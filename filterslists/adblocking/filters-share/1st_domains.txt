@@ -1,3 +1,4 @@
+||nva.aagag.com^
 ||ad.syncad.kr^
 ||ads-api.daum.net^
 ||serv.ds.kakao.com^

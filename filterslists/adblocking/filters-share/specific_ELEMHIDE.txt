@@ -152,6 +152,9 @@ search.danawa.com##.powershopping
 dpg.danawa.com###danawa-gnb-banner
 m.danawa.com##.goods-list__ad
 danawa.com###danawa_main_container > .main-top > .main-top__center > .main-middlebnr
+! aagag.com
+aagag.com##.la
+aagag.com##.ad
 !
 m.ruliweb.com##.board_main .user_view_target ~ .row:not(:has(.source_url))
 te31.com###cf-te31-main-rectangle[data-cf-media-slot^="slot_"]

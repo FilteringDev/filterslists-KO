@@ -90,8 +90,6 @@ spotvnow.co.kr#%#//scriptlet('prevent-fetch', 'pagead2.googlesyndication.com/pag
 !#endif
 aagag.com#%#//scriptlet('trusted-prevent-xhr', 'pagead2.googlesyndication.com/pagead/js/adsbygoogle.js', 'length:8000-10000 google')
 aagag.com#%#//scriptlet('trusted-prevent-xhr', 'ssl.pstatic.net/tveta/libs/glad/prod/gfp-core.js', 'length:8000-10000 naver.com')
-aagag.com#@#ins.adsbygoogle[data-ad-slot]
-aagag.com#$#.la { height: 75px !important; width: 75px !important; visibility: hidden !important; }
 ! t.hi098123.com
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=t.hi098123.com
 @@||pagead2.googlesyndication.com/pagead/managed/js/adsense/*/show_ads_impl_fy2021.js$domain=t.hi098123.com
