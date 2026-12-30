@@ -156,6 +156,8 @@ danawa.com###danawa_main_container > .main-top > .main-top__center > .main-middl
 aagag.com##.la
 aagag.com##.ad
 !
+nara-speller.co.kr##div[data-cptid]
+nara-speller.co.kr##footer
 m.ruliweb.com##.board_main .user_view_target ~ .row:not(:has(.source_url))
 te31.com###cf-te31-main-rectangle[data-cf-media-slot^="slot_"]
 te31.com###bbs > table[style^="min-height:"][style*="border-left:"]:has(td[style^="padding:"])
@@ -173,7 +175,6 @@ m.ilbe.com##.ilbe-view-endad
 m.ilbe.com###mob_list_top_house
 spotvnews.co.kr##.topBannerSwiper
 m.ppomppu.co.kr###wrap > div[style^="margin:"]:not([class])
-nara-speller.co.kr##.pc\:bg-slate-200.dark\:pc\:bg-dark-base
 webtoonguide.com###free-webtoon-2024-index-page
 ygosu.com##table tr:has(> td.tit > a[href*="_article/ad/"])
 ygosu.com##.ygosu_banner[data-yg-banner-position]
