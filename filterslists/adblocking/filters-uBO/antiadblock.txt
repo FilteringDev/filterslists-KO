@@ -35,12 +35,6 @@ aagag.com##+js(trusted-prevent-xhr, pagead2.googlesyndication.com/pagead/js/adsb
 aagag.com##+js(trusted-prevent-xhr, ssl.pstatic.net/tveta/libs/glad/prod/gfp-core.js, join:;;length:8000-10000;;naver.com)
 ! aglint-disable-next-line no-invalid-modifiers
 ||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=aagag.com,xmlhttprequest,redirect=googlesyndication_adsbygoogle.js
-! t.hi098123.com
-@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=t.hi098123.com
-@@||pagead2.googlesyndication.com/pagead/managed/js/adsense/*/show_ads_impl_fy2021.js$domain=t.hi098123.com
-t.hi098123.com#@#ins.adsbygoogle[data-ad-slot]
-@@||googletagmanager.com/gtag/js$domain=t.hi098123.com,script
-t.hi098123.com#$#.tabad { top: -100px !important; }
 ! dcinside.com
 dcinside.com##+js(remove-cookie, gaejuki_ad)
 m.dcinside.com##+js(remove-cookie, find_ab)
