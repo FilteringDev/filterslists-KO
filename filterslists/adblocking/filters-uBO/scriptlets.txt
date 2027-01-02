@@ -8,6 +8,7 @@ watchfreejavonline.co##+js(acis, popMagic.init)
 apycsports.com##*[class*="not_cookie"]:remove-class(not_cookie)
 banhub.xyz##*[class*="backdrop-blur-lg"]:remove-class(backdrop-blur-lg)
 ! m.humoruniv.com
+m.humoruniv.com##+js(acis, MutationObserver, setup_adsense_fallback)
 m.humoruniv.com##+js(set, setup_adsense_fallback, noopFunc)
 m.humoruniv.com##+js(rmnt, script, /run[\s\S]*?data[\s\S]*?OnClick[\s\S]*?ad\d_/)
 m.humoruniv.com##+js(set, list_end_run_read_top_boom, noopFunc)

@@ -3,6 +3,7 @@ zum.com#%#//scriptlet('set-constant', '_ads_zum_main_initbanner_750_zum_main_br_
 ! PopMagic
 watchfreejavonline.co#%#//scriptlet('abort-current-inline-script', 'popMagic.init')
 ! m.humoruniv.com
+m.humoruniv.com#%#//scriptlet('abort-current-inline-script', 'MutationObserver', 'setup_adsense_fallback')
 m.humoruniv.com#%#//scriptlet('set-constant', 'setup_adsense_fallback', 'noopFunc')
 m.humoruniv.com#%#//scriptlet('remove-node-text', 'script', '/=\WdisplayUrl\W[\w\W]+\$\( *document *\) *\.ready *\( *function *\( *\) *{[ \n\t]*setTimeout *\( *function *\( *\) *\{[\w\W]*document\.cookie *= *\W{1,2}\w+=ok; */')
 m.humoruniv.com#%#//scriptlet('remove-node-text', 'script', '/run[\s\S]*?data[\s\S]*?OnClick[\s\S]*?ad\d_/')
